@@ -1,16 +1,19 @@
-## Hi there 👋
+# ¡Hola! Soy Joaquín 👋
 
-<!--
-**JoaquinFedericoPerezLari/JoaquinFedericoPerezLari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico Superior en Análisis Funcional de Sistemas Informáticos.
 
-Here are some ideas to get you started:
+Me interesa el desarrollo de software, el análisis de sistemas y la resolución de problemas mediante tecnología.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologías y herramientas
+- C# y .NET
+- .NET MAUI
+- ASP.NET Core Web API
+- SQL Server
+- Entity Framework Core
+- Git y GitHub
+
+### Proyecto destacado
+**QRAssistance** — Sistema de gestión desarrollado como proyecto integrador de mi formación académica.
+
+### Intereses
+Desarrollo de aplicaciones, bases de datos, análisis funcional y aprendizaje continuo.
